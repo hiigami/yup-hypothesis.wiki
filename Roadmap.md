@@ -14,20 +14,22 @@
 
 - [ ] Lazy
 - [ ] Ref
+- [ ] Set locale
 
 ### Mixed
 
 - [x] Default
 - [x] Defined
+- [ ] Get default
 - [ ] Not one of
 - [x] Not required
 - [x] Nullable
 - [x] One of
 - [x] Required
-- [ ] Strict
+- [ ] :cyclone: Strict
 - [x] Strip
 - [ ] With mutation
-- [ ] When
+- [ ] :cyclone: When
 - [x] Transform
 
 ### String
@@ -77,6 +79,11 @@
 - [x] Camel case
 - [x] Constant case
 - [x] From
-- [ ] :cyclone: No unknown
+- [x] Get default from shape
+- [x] No unknown
 - [x] Omit
 - [x] Pick
+- [x] Shape
+- [x] Snake case
+- [x] Transform keys
+- [x] Unknown
