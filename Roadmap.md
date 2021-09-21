@@ -37,7 +37,7 @@
 - [x] Email
 - [x] Ensure
 - [x] Length
-- [x] Matches
+- [ ] Matches
 - [x] Max
 - [x] Min
 - [x] Trim
