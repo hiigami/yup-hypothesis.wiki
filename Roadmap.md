@@ -2,11 +2,11 @@
 
 ## Legends
 
-| Mark                   | Description      |
-| :--------------------: | :--------------: |
-| <ul><li>[ ] </li></ul> | work not started |
-| <ul><li>[x] </li></ul> | work completed   |
-| :cyclone:              | on-going work    |
+| Mark                   | Description       |
+| :--------------------: | :---------------: |
+| <ul><li>[ ] </li></ul> | work not started  |
+| <ul><li>[x] </li></ul> | work completed    |
+| :construction:         | on-going work     |
 
 ## yup API
 
@@ -26,10 +26,10 @@
 - [x] Nullable
 - [x] One of
 - [x] Required
-- [ ] :cyclone: Strict
+- [ ] :construction: Strict
 - [x] Strip
 - [ ] With mutation
-- [ ] :cyclone: When
+- [ ] :construction: When
 - [x] Transform
 
 ### String
