@@ -66,7 +66,7 @@
 - [ ] :construction: Strict
 - [x] :rocket: Strip
 - [ ] With mutation
-- [x] :rocket: When - Use rules from returned schema. Since the rules are not overwritten and to keep it simple the presence from the base schema will be taken into consideration
+- [x] :rocket: When - Use rules from returned schema. Since the rules are not overwritten, only the presence from the base schema will be taken into consideration
 - [x] :rocket: Transform
 
 ### Number
