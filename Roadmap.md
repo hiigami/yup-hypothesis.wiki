@@ -29,7 +29,7 @@
 - [ ] :construction: Strict
 - [x] Strip
 - [ ] With mutation
-- [ ] :construction: When
+- [x] When - Use rules from returned schema. Since the rules are not overwritten and to keep it simple the presence from the base schema will be taken into consideration.
 - [x] Transform
 
 ### String
