@@ -2,15 +2,52 @@
 
 ## Legends
 
-| Mark                   | Description       |
-| :--------------------: | :---------------: |
-| <ul><li>[ ] </li></ul> | work not started  |
-| <ul><li>[x] </li></ul> | work completed    |
-| :construction:         | on-going work     |
+|          Mark          |    Description     |
+| :--------------------: | :----------------: |
+| <ul><li>[ ] </li></ul> |  work not started  |
+| <ul><li>[x] </li></ul> |   work completed   |
+|     :construction:     |   on-going work    |
+|       :bookmark:       | marked for release |
+|        :rocket:        |      released      |
+
+## Example function
+
+### Schemas
+
+- [x] :rocket: Array
+- [x] :rocket: Boolean
+- [x] :rocket: Date
+- [ ] Lazy
+- [ ] :construction: Mixed
+- [x] :rocket: Number
+- [x] :rocket: Object
+- [x] :rocket: String
+
+### Options
+
+- [x] :rocket: Context - Used only for conditionals (e.g., `schema.when(...)`)
 
 ## yup API
 
-### yup
+### Array
+
+- [x] :rocket: Compact
+- [x] :rocket: Ensure
+- [x] :rocket: Length
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: Of
+
+### Boolean
+
+- [x] :rocket: Boolean
+
+### Date
+
+- [x] :rocket: Max
+- [x] :rocket: Min
+
+### Miscellaneous
 
 - [ ] Lazy
 - [ ] Ref
@@ -18,74 +55,56 @@
 
 ### Mixed
 
-- [x] Default
-- [x] Defined
+- [x] :rocket: Default
+- [x] :rocket: Defined
 - [ ] Get default
 - [ ] Not one of
-- [x] Not required
-- [x] Nullable
-- [x] One of
-- [x] Required
+- [x] :rocket: Not required
+- [x] :rocket: Nullable
+- [x] :rocket: One of
+- [x] :rocket: Required
 - [ ] :construction: Strict
-- [x] Strip
+- [x] :rocket: Strip
 - [ ] With mutation
-- [x] When - Use rules from returned schema. Since the rules are not overwritten and to keep it simple the presence from the base schema will be taken into consideration.
-- [x] Transform
-
-### String
-
-- [x] Email
-- [x] Ensure
-- [x] Length
-- [x] Lower case
-- [ ] Matches
-- [x] Max
-- [x] Min
-- [x] Trim
-- [x] Upper case
-- [x] URL
-- [x] UUID
+- [x] :rocket: When - Use rules from returned schema. Since the rules are not overwritten and to keep it simple the presence from the base schema will be taken into consideration
+- [x] :rocket: Transform
 
 ### Number
 
-- [x] Integer
-- [x] Less than
-- [x] Max
-- [x] Min
-- [x] More than
-- [x] Negative
-- [x] Positive
-- [x] Round
-- [x] Truncate
-
-### Boolean
-
-- [x] Boolean
-
-### Date
-
-- [x] Max
-- [x] Min
-
-### Array
-
-- [x] Compact
-- [x] Ensure
-- [x] Length
-- [x] Max
-- [x] Min
-- [x] Of
+- [x] :rocket: Integer
+- [x] :rocket: Less than
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: More than
+- [x] :rocket: Negative
+- [x] :rocket: Positive
+- [x] :rocket: Round
+- [x] :rocket: Truncate
 
 ### Object
 
-- [x] Camel case
-- [x] Constant case
-- [x] From
-- [x] Get default from shape
-- [x] No unknown
-- [x] Omit
-- [x] Pick
-- [x] Shape
-- [x] Snake case
-- [x] Transform keys
-- [x] Unknown
+- [x] :rocket: Camel case
+- [x] :rocket: Constant case
+- [x] :rocket: From
+- [x] :rocket: Get default from shape
+- [x] :rocket: No unknown
+- [x] :rocket: Omit
+- [x] :rocket: Pick
+- [x] :rocket: Shape
+- [x] :rocket: Snake case
+- [x] :rocket: Transform keys
+- [x] :rocket: Unknown
+
+### String
+
+- [x] :rocket: Email
+- [x] :rocket: Ensure
+- [x] :rocket: Length
+- [x] :rocket: Lower case
+- [ ] :construction: Matches
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: Trim
+- [x] :rocket: Upper case
+- [x] :rocket: URL
+- [x] :rocket: UUID
