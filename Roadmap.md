@@ -37,10 +37,12 @@
 - [x] Email
 - [x] Ensure
 - [x] Length
+- [x] Lower case
 - [ ] Matches
 - [x] Max
 - [x] Min
 - [x] Trim
+- [x] Upper case
 - [x] URL
 - [x] UUID
 
