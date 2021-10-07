@@ -18,7 +18,7 @@
 - [x] :rocket: Boolean
 - [x] :rocket: Date
 - [ ] Lazy
-- [ ] :construction: Mixed
+- [x] Mixed
 - [x] :rocket: Number
 - [x] :rocket: Object
 - [x] :rocket: String
