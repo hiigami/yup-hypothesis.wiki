@@ -41,7 +41,7 @@
 ### Boolean
 
 - [x] :bookmark: Is false
-- [x] :bookmark: Is True
+- [x] :bookmark: Is true
 
 ### Date
 
