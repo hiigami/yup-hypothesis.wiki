@@ -40,7 +40,8 @@
 
 ### Boolean
 
-- [x] :rocket: Boolean
+- [x] :bookmark: Is false
+- [x] :bookmark: Is True
 
 ### Date
 
