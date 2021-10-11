@@ -19,6 +19,7 @@
 - [x] :rocket: Date
 - [ ] Lazy
 - [x] :rocket: Mixed - Will return one of the following: boolean, date, number, object, string
+  - [ ] :construction: Include array as a return value
 - [x] :rocket: Number
 - [x] :rocket: Object
 - [x] :rocket: String
