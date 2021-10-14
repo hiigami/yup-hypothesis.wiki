@@ -19,7 +19,7 @@
 - [x] :rocket: Date
 - [ ] Lazy
 - [x] :rocket: Mixed - Will return one of the following: boolean, date, number, object, string
-  - [x] :bookmark: Include array as a return value. Array size is limited to a maximum of 20.
+  - [x] :rocket: Include array as a return value. Array size is limited to a maximum of 20.
 - [x] :rocket: Number
 - [x] :rocket: Object
 - [x] :rocket: String
