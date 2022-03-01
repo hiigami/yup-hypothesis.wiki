@@ -59,7 +59,6 @@
 
 - [x] :rocket: Default
 - [x] :rocket: Defined
-- [ ] Get default
 - [ ] Not one of
 - [x] :rocket: Not required
 - [x] :rocket: Nullable
