@@ -66,7 +66,7 @@
 - [x] :rocket: Required
 - [x] :rocket: Strict - If not defined or false it will return a valid value, but could be a different type from the one expected
 - [x] :rocket: Strip
-- [ ] :construction: With mutation
+- [x] :rocket: With mutation
 - [x] :rocket: When - Use rules from returned schema. Since the rules are not overwritten, only the presence from the base schema will be taken into consideration
 - [x] :rocket: Transform
 
