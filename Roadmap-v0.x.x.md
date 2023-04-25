@@ -1,0 +1,111 @@
+# The yup-hypothesis Roadmap
+
+## Legends
+
+|          Mark          |    Description     |
+| :--------------------: | :----------------: |
+| <ul><li>[ ] </li></ul> |  work not started  |
+| <ul><li>[x] </li></ul> |   work completed   |
+|     :construction:     |   on-going work    |
+|       :bookmark:       | marked for release |
+|        :rocket:        |      released      |
+
+## Example function
+
+### Schemas
+
+- [x] :rocket: Array
+- [x] :rocket: Boolean
+- [x] :rocket: Date
+- [ ] Lazy
+- [x] :rocket: Mixed - Will return one of the following: boolean, date, number, object, string
+  - [x] :rocket: Include array as a return value. Array size is limited to a maximum of 20.
+- [x] :rocket: Number
+- [x] :rocket: Object
+- [x] :rocket: String
+
+### Options
+
+- [x] :rocket: Context - Used only for conditionals (e.g., `schema.when(...)`)
+
+## yup API
+
+### Array
+
+- [x] :rocket: Compact
+- [x] :rocket: Ensure
+- [x] :rocket: Length
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: Of
+
+### Boolean
+
+- [x] :rocket: Is false
+- [x] :rocket: Is true
+
+### Date
+
+- [x] :rocket: Max
+- [x] :rocket: Min
+
+### Miscellaneous
+
+- [ ] Lazy
+- [ ] Ref
+- [ ] Set locale
+
+### Mixed
+
+- [x] :rocket: Default
+- [x] :rocket: Defined
+- [ ] Not one of
+- [x] :rocket: Not required
+- [x] :rocket: Nullable
+- [x] :rocket: One of
+- [x] :rocket: Required
+- [x] :rocket: Strict - If not defined or false it will return a valid value, but could be a different type from the one expected
+- [x] :rocket: Strip
+- [x] :rocket: With mutation
+- [x] :rocket: When - Use rules from returned schema. Since the rules are not overwritten, only the presence from the base schema will be taken into consideration
+- [x] :rocket: Transform
+
+### Number
+
+- [x] :rocket: Integer
+- [x] :rocket: Less than
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: More than
+- [x] :rocket: Negative
+- [x] :rocket: Positive
+- [x] :rocket: Round
+- [x] :rocket: Truncate
+
+### Object
+
+- [x] :rocket: Camel case
+- [x] :rocket: Constant case
+- [x] :rocket: From
+- [x] :rocket: Get default from shape
+- [x] :rocket: No unknown
+- [x] :rocket: Omit
+- [x] :rocket: Pick
+- [x] :rocket: Shape
+- [x] :rocket: Snake case
+- [x] :rocket: Transform keys
+- [x] :rocket: Unknown
+
+### String
+
+- [x] :rocket: Email
+- [x] :rocket: Ensure
+- [x] :rocket: Length
+- [x] :rocket: Lower case
+- [ ] :construction: Matches
+- [x] :rocket: Max
+- [x] :rocket: Min
+- [x] :rocket: Trim
+- [x] :rocket: Upper case
+- [x] :rocket: URL
+- [x] :rocket: UUID
