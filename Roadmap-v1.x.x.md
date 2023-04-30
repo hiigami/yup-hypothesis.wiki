@@ -108,5 +108,9 @@
 - [x] :rocket: Min
 - [x] :rocket: Trim
 - [x] :rocket: Upper case
-- [x] :rocket: URL
+- [x] :rocket: URL - Changed URL creation to [WHATWG](https://html.spec.whatwg.org/multipage/input.html#valid-e-mail-address), same as yup
 - [x] :rocket: UUID
+
+### Tuple
+
+- [x] :rocket:
