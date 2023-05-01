@@ -28,7 +28,7 @@
 
 - [x] :rocket: Context - Used only for conditionals (e.g., `schema.when(...)`)
 
-## yup API
+## yup API 0.x.x
 
 ### Array
 
