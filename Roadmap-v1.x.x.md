@@ -53,7 +53,7 @@
 ### Miscellaneous
 
 - [ ] Lazy
-- [ ] :bookmark: Ref
+- [ ] :rocket: Ref
 - [ ] Set locale
 
 ### Mixed
