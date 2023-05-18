@@ -35,6 +35,7 @@
 
 - [x] :rocket: Compact
 - [x] :rocket: Ensure
+- [x] :construction: JSON
 - [x] :rocket: Length
 - [x] :rocket: Max
 - [x] :rocket: Min
@@ -92,6 +93,7 @@
 - [x] :rocket: Constant case
 - [x] :rocket: From
 - [x] :rocket: Get default from shape
+- [x] :construction: JSON
 - [x] :rocket: No unknown
 - [x] :rocket: Omit
 - [x] :rocket: Pick
