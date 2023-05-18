@@ -54,6 +54,7 @@
 
 - [ ] Lazy
 - [x] :rocket: Ref
+  - [ ] With options
 - [ ] Set locale
 
 ### Mixed
