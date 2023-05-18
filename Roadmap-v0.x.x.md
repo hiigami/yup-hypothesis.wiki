@@ -102,7 +102,7 @@
 - [x] :rocket: Ensure
 - [x] :rocket: Length
 - [x] :rocket: Lower case
-- [ ] :construction: Matches
+- [ ] Matches
 - [x] :rocket: Max
 - [x] :rocket: Min
 - [x] :rocket: Trim
