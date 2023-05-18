@@ -61,10 +61,12 @@
 
 - [x] :rocket: Default
 - [x] :rocket: Defined
+- [x] :rocket: Non nullable
 - [ ] Not one of
 - [x] :rocket: Not required
 - [x] :rocket: Nullable
 - [x] :rocket: One of
+- [x] :rocket: Optiponal
 - [x] :rocket: Required
 - [x] :rocket: Strict - If not defined or false it will return a valid value, but could be a different type from the one expected
 - [x] :rocket: Strip
