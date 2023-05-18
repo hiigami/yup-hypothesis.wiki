@@ -27,7 +27,7 @@
 
 ### Options
 
-- [x] :rocket: Context - Used only for conditionals (e.g., `schema.when(...)`)
+- [x] :rocket: Context - Used for conditionals (e.g., `schema.when(...)`) and `yup.ref`.
 
 ## yup API 1.x.x
 
