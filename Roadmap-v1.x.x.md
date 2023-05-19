@@ -60,7 +60,7 @@
 
 ### Mixed
 
-- [x] :rocket: Concat - This works, but yup does some weird thing for some schemas(e.g., for tuple it return only the concat tuple, it's not a union)
+- [x] :rocket: Concat - This works, but yup does some weird thing for some schemas. (e.g., for tuple it return only the concat tuple, it's not a union)
 - [x] :rocket: Default
 - [x] :rocket: Defined
 - [x] :rocket: Non nullable
