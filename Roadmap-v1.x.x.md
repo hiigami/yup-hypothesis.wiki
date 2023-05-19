@@ -60,7 +60,7 @@
 
 ### Mixed
 
-- [ ] Concat
+- [x] :rocket: Concat
 - [x] :rocket: Default
 - [x] :rocket: Defined
 - [x] :rocket: Non nullable
