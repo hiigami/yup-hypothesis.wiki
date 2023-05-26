@@ -64,7 +64,7 @@
 - [x] :rocket: Default
 - [x] :rocket: Defined
 - [x] :rocket: Non nullable
-- [ ] Not one of
+- [ ] :construction: Not one of
 - [x] :rocket: Not required
 - [x] :rocket: Nullable
 - [x] :rocket: One of
