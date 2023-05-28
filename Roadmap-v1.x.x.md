@@ -65,6 +65,8 @@
 - [x] :rocket: Defined
 - [x] :rocket: Non nullable
 - [ ] :construction: Not one of
+  - [x] :bookmark: Support for string, number, date and bool
+  - [ ] :construction: Support for array, tuple, object and mixed
 - [x] :rocket: Not required
 - [x] :rocket: Nullable
 - [x] :rocket: One of
